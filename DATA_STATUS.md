@@ -12,7 +12,7 @@ Last updated: 2026-06-25
 
 ## Validation pipeline status
 
-- [ ] Schema defined (`schema.json` — shell only, v0.0.0)
+- [x] Schema defined (`schema.json` — mirror of Velantrim Fact v3.2)
 - [ ] Intake process documented
 - [ ] First batch of raw entries ingested
 - [ ] First batch reviewed and moved to registry

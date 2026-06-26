@@ -6,8 +6,9 @@ Format: `[version] YYYY-MM-DD — description`
 
 ---
 
-## [0.0.0] 2026-06-25 — Initial shell
+## [3.2] 2026-06-25 — Science Core schema mirror
 
-- Schema file created as a structural placeholder.
-- No fields are finalized; shape is indicative only.
-- Breaking changes expected before v1.0.0.
+- `schema.json` mirrors the original `velantrian/science-core` Velantrim Fact v3.2 schema.
+- Only the `id.description` text was translated from Russian to English.
+- No fact fields were added, removed, or renamed.
+- This repository still contains no fact data.
